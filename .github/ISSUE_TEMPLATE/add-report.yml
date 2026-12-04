@@ -18,7 +18,7 @@ body:
     id: source
     attributes:
       label: Source link
-      description: arXiv abs link preferred; otherwise an official PDF, or an official blog/docs page from the developer.
+      description: Exactly one link. arXiv abs link preferred; otherwise an official PDF, or an official blog/docs page from the developer.
       placeholder: https://arxiv.org/abs/2505.09388
     validations:
       required: true

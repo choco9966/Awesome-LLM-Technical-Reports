@@ -1,0 +1,46 @@
+name: Check list
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  issues: read
+  pull-requests: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+
+      - name: README counts, format, order, duplicates
+        run: python scripts/check_readme.py README.md
+
+      - name: One report per PR, tied to one issue
+        if: github.event_name == 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_BODY: ${{ github.event.pull_request.body }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          REPO: ${{ github.repository }}
+        run: |
+          git show "$BASE_SHA:README.md" > "$RUNNER_TEMP/base_README.md"
+          printf '%s' "$PR_BODY" > "$RUNNER_TEMP/pr_body.md"
+          python scripts/check_pr.py \
+            --base "$RUNNER_TEMP/base_README.md" \
+            --head README.md \
+            --pr-body "$RUNNER_TEMP/pr_body.md" \
+            --repo "$REPO"
