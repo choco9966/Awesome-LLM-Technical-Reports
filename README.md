@@ -12,7 +12,7 @@ A curated list of **technical reports for large language models** — the docume
 
 - **Source**: an arXiv preprint (preferred), an official paper PDF (📄), or an official blog / documentation page from the model developer (📝) when no paper exists yet. Third-party posts and news articles are not included.
 - **Scope**: reports about a specific model or model family (not surveys, benchmarks, or third-party analyses).
-- **Date**: the first arXiv submission date (v1), or the publication date of the PDF / blog. Unknown dates show `—`.
+- **Date**: the first arXiv submission date (v1), or the publication date of the PDF / blog, as `YYYY-MM-DD`. Use `YYYY-MM` when only the month is known; unknown dates show `—` (listed last).
 - **Placement**: each report appears once, in its primary category. Within a section, entries are newest first.
 
 ## How Categories Are Assigned
@@ -181,8 +181,8 @@ Reports whose main contribution is reasoning post-training (long CoT, RL with ve
 
 | Date | Model | Report |
 | --- | --- | --- |
-| 2026-06-02 | MAI-Thinking-1 📄 | [MAI-Thinking-1: Building a Hill-Climbing Machine](https://microsoft.ai/pdf/mai-thinking-1.pdf) |
 | 2026-06-15 | VibeThinker-3B | [VibeThinker-3B: Exploring the Frontier of Verifiable Reasoning in Small Language Models](https://arxiv.org/abs/2606.16140) |
+| 2026-06-02 | MAI-Thinking-1 📄 | [MAI-Thinking-1: Building a Hill-Climbing Machine](https://microsoft.ai/pdf/mai-thinking-1.pdf) |
 | 2026-01-23 | LongCat-Flash-Thinking-2601 | [LongCat-Flash-Thinking-2601 Technical Report](https://arxiv.org/abs/2601.16725) |
 | 2025-11-09 | VibeThinker-1.5B | [Tiny Model, Big Logic: Diversity-Driven Optimization Elicits Large-Model Reasoning Ability in VibeThinker-1.5B](https://arxiv.org/abs/2511.06221) |
 | 2025-10-21 | Ring-1T | [Every Step Evolves: Scaling Reinforcement Learning for Trillion-Scale Thinking Model](https://arxiv.org/abs/2510.18855) |
@@ -441,11 +441,20 @@ Method papers that ship a model as their main evidence.
 
 ## Contributing
 
-1. Open an issue with the **Add a report** template — **one report per issue**.
-2. Add one row to the matching section (newest first) using the format below, then open a PR that links the issue (`Closes #N`).
+1. Open an issue with the **Add a report** template — **one report per issue** (one source link).
+2. Add that one row to the matching section (newest first) using the format below, update the `reports-N` badge and the section counts in [Contents](#contents), then open a PR that closes the issue (`Closes #N`). **One report per PR.**
 
 ```markdown
 | YYYY-MM-DD | Model | [Original Report Title](https://arxiv.org/abs/XXXX.XXXXX) |
 ```
 
-Use the report title exactly as it appears on arXiv, and the v1 submission date. Please check that the report is not already listed in another section.
+Use the report title exactly as it appears on arXiv (it must match the issue's *Report title*), and the v1 submission date. Non-arXiv links need 📄 (official PDF) or 📝 (blog / docs). Please check that the report is not already listed in another section.
+
+Before opening the PR, run the checks locally (Python 3.9+, no dependencies):
+
+```bash
+python3 scripts/check_readme.py
+python3 -m unittest discover -s tests
+```
+
+CI runs the same checks on every PR, plus `scripts/check_pr.py`, which fails if the PR adds more than one report, does not close exactly one issue, or the issue's link and title do not match the added row. PRs that add no reports (fixes, reordering, tooling) skip that last check.
