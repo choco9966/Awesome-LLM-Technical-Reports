@@ -1,6 +1,6 @@
 # Awesome LLM Technical Reports [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-![Reports](https://img.shields.io/badge/reports-270-blue) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
+![Reports](https://img.shields.io/badge/reports-271-blue) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
 A curated list of **technical reports for large language models** — the documents where model builders describe architecture, data, pre-training, and post-training. The list focuses on **text LLMs**; reports of natively multimodal models are kept when the language model is the core of the report (marked 🧩).
 
@@ -35,22 +35,22 @@ Each report is placed by **what its own abstract says it was designed for**, not
 ## Contents
 
 - [How Categories Are Assigned](#how-categories-are-assigned)
-- [General-Purpose LLMs](#general-purpose-llms) (94)
-  - [2025–2026](#20252026) (46)
+- [General-Purpose LLMs](#general-purpose-llms) (100)
+  - [2025–2026](#20252026) (52)
   - [2023–2024](#20232024) (37)
   - [2020–2022](#20202022) (11)
-- [Reasoning-Centric LLMs](#reasoning-centric-llms) (20)
+- [Reasoning-Centric LLMs](#reasoning-centric-llms) (21)
 - [Code LLMs](#code-llms) (27)
 - [Math & Science LLMs](#math--science-llms) (12)
-- [Language- & Region-Specific LLMs](#language---region-specific-llms) (50)
+- [Language- & Region-Specific LLMs](#language---region-specific-llms) (51)
   - [🇰🇷 Korean](#-korean) (18)
   - [🇯🇵 Japanese](#-japanese) (2)
-  - [🇪🇺 European](#-european) (7)
+  - [🇪🇺 European](#-european) (8)
   - [🇨🇳 Chinese (early large-scale)](#-chinese-early-large-scale) (9)
   - [🌐 Multilingual](#-multilingual) (14)
 - [Small & On-Device LLMs](#small--on-device-llms) (22)
 - [Architecture Exploration](#architecture-exploration) (24)
-- [Fully Open LLMs](#fully-open-llms) (12)
+- [Fully Open LLMs](#fully-open-llms) (13)
 - [Related: Training Methods](#related-training-methods) (1)
 - [Surveys](#surveys)
 - [Related Lists](#related-lists)
@@ -64,6 +64,7 @@ Foundation models trained for broad capability. Grouped by the first arXiv submi
 
 | Date | Model | Report |
 | --- | --- | --- |
+| 2026-12-03 | MiniMax-M4 🧩 📄 | [MiniMax-M4: Scaling Model Intelligence Under Compute Constraints](https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf) |
 | 2026-11-16 | Beam 📄 | [Beam Model Technical Report](https://reflection.ai/documents/beam-model-tech-report) |
 | 2026-11-05 | Inkling 2 Small 🧩 📝 | [Introducing Inkling 2 Small](https://thinkingmachines.ai/news/inkling-2-small/) |
 | 2026-11-04 | Kimi K3.1 Pro 🧩 📝 | [Kimi K3.1 Pro Tech Blog: Advancing Open Intelligence](https://www.kimi.ai/blog/kimi-k3-1-pro) |
