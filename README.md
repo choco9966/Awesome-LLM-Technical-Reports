@@ -202,6 +202,7 @@ Reports whose main contribution is reasoning post-training (long CoT, RL with ve
 | 2025-03-06 | QwQ-32B 📝 | [QwQ-32B: Embracing the Power of Reinforcement Learning](https://qwenlm.github.io/blog/qwq-32b/) |
 | 2025-01-22 | DeepSeek-R1 | [DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning](https://arxiv.org/abs/2501.12948) |
 | 2025-01-22 | Kimi k1.5 🧩 | [Kimi k1.5: Scaling Reinforcement Learning with LLMs](https://arxiv.org/abs/2501.12599) |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 
 ## Code LLMs
 
