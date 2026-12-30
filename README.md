@@ -1,6 +1,6 @@
 # Awesome LLM Technical Reports [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-![Reports](https://img.shields.io/badge/reports-271-blue) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
+![Reports](https://img.shields.io/badge/reports-272-blue) ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
 A curated list of **technical reports for large language models** — the documents where model builders describe architecture, data, pre-training, and post-training. The list focuses on **text LLMs**; reports of natively multimodal models are kept when the language model is the core of the report (marked 🧩).
 
@@ -42,8 +42,8 @@ Each report is placed by **what its own abstract says it was designed for**, not
 - [Reasoning-Centric LLMs](#reasoning-centric-llms) (21)
 - [Code LLMs](#code-llms) (27)
 - [Math & Science LLMs](#math--science-llms) (12)
-- [Language- & Region-Specific LLMs](#language---region-specific-llms) (51)
-  - [🇰🇷 Korean](#-korean) (18)
+- [Language- & Region-Specific LLMs](#language---region-specific-llms) (52)
+  - [🇰🇷 Korean](#-korean) (19)
   - [🇯🇵 Japanese](#-japanese) (2)
   - [🇪🇺 European](#-european) (8)
   - [🇨🇳 Chinese (early large-scale)](#-chinese-early-large-scale) (9)
@@ -264,6 +264,7 @@ Models whose report centers on a specific language, region, or multilingual cove
 
 | Date | Model | Report |
 | --- | --- | --- |
+| 2026-12-24 | HyperCLOVA X OMNI 🧩 | [HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services](https://arxiv.org/abs/2612.43893) |
 | 2026-08-10 | Motif 3 | [Motif 3: Technical Report](https://arxiv.org/abs/2608.09119) |
 | 2026-08-05 | K-EXAONE 2.0 | [K-EXAONE 2.0 Technical Report](https://arxiv.org/abs/2608.04505) |
 | 2026-07-22 | Solar Open 2 | [Solar Open 2 Technical Report](https://arxiv.org/abs/2607.20062) |
